@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kampung Mancong - Website Resmi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- Navbar -->
+  <header class="bg-emerald-800 text-white sticky top-0 z-50 shadow">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+      <div>
+        <h1 class="font-bold text-lg leading-tight">Kampung Mancong</h1>
+        <p class="text-xs text-emerald-200">Kec. Jempang, Kab. Kutai Barat</p>
+      </div>
+      <nav class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="#beranda" class="hover:text-emerald-200">Beranda</a>
+        <a href="#profil" class="hover:text-emerald-200">Profil</a>
+        <a href="#transparansi" class="hover:text-emerald-200">Transparansi</a>
+        <a href="#layanan" class="hover:text-emerald-200">Layanan</a>
+        <a href="#kontak" class="hover:text-emerald-200">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="beranda" class="bg-gradient-to-br from-emerald-800 to-teal-700 text-white py-16 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <span class="inline-block bg-emerald-600/60 text-xs uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+        Portal Informasi Resmi
+      </span>
+      <h2 class="text-3xl md:text-5xl font-bold mb-4">Selamat Datang di Kampung Mancong</h2>
+      <p class="text-emerald-100 text-base md:text-lg mb-8">
+        Media informasi, transparansi anggaran, dan pelayanan administrasi masyarakat secara cepat, terbuka, dan mudah diakses.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="#layanan" class="bg-white text-emerald-800 font-semibold px-5 py-2.5 rounded-lg shadow hover:bg-emerald-50 transition">
+          Cek Syarat Surat
+        </a>
+        <a href="#transparansi" class="border border-white/70 text-white font-semibold px-5 py-2.5 rounded-lg hover:bg-white/10 transition">
+          Lihat APB Kampung
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profil -->
+  <section id="profil" class="max-w-6xl mx-auto px-4 py-14">
+    <h3 class="text-2xl font-bold text-slate-900 mb-6 border-l-4 border-emerald-700 pl-3">Profil Kampung</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 md:col-span-2">
+        <h4 class="font-bold text-lg mb-2 text-emerald-800">Visi & Misi</h4>
+        <p class="text-slate-600 mb-3">
+          Mewujudkan Kampung Mancong yang maju, mandiri, transparan dalam tata kelola pemerintahan, serta sejahtera dalam kehidupan bermasyarakat.
+        </p>
+        <ul class="list-disc list-inside text-slate-600 space-y-1 text-sm">
+          <li>Meningkatkan kualitas pelayanan administrasi kependudukan yang cepat dan akuntabel.</li>
+          <li>Mengelola anggaran kampung (APB Kampung) secara terbuka dan tepat sasaran.</li>
+          <li>Mendukung penataan batas wilayah RT dan pembangunan infrastruktur kampung.</li>
+        </ul>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+        <h4 class="font-bold text-lg mb-3 text-emerald-800">Data Ringkas</h4>
+        <ul class="space-y-2 text-sm text-slate-700">
+          <li class="flex justify-between border-b pb-1"><span>Kecamatan</span><span class="font-semibold">Jempang</span></li>
+          <li class="flex justify-between border-b pb-1"><span>Kabupaten</span><span class="font-semibold">Kutai Barat</span></li>
+          <li class="flex justify-between border-b pb-1"><span>Provinsi</span><span class="font-semibold">Kalimantan Timur</span></li>
+          <li class="flex justify-between border-b pb-1"><span>Jumlah RT</span><span class="font-semibold">[Isi Jumlah]</span></li>
+          <li class="flex justify-between"><span>Jumlah Penduduk</span><span class="font-semibold">[Isi Jumlah]</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transparansi APB Kampung -->
+  <section id="transparansi" class="bg-slate-100 py-14 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="text-2xl font-bold text-slate-900 mb-2 border-l-4 border-emerald-700 pl-3">Transparansi APB Kampung</h3>
+      <p class="text-sm text-slate-600 mb-6">Ringkasan Anggaran Pendapatan dan Belanja Kampung (ganti angka sesuai tahun berjalan).</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white p-5 rounded-xl shadow-sm">
+          <p class="text-xs text-slate-500 uppercase font-semibold">Pendapatan Kampung</p>
+          <p class="text-2xl font-bold text-emerald-700 mt-1">Rp 0</p>
+          <p class="text-xs text-slate-400 mt-1">DD, ADD, PADes, dll.</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl shadow-sm">
+          <p class="text-xs text-slate-500 uppercase font-semibold">Belanja Bidang Pemerintahan</p>
+          <p class="text-2xl font-bold text-slate-800 mt-1">Rp 0</p>
+          <p class="text-xs text-slate-400 mt-1">Siltap, Operasional, Kantor</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl shadow-sm">
+          <p class="text-xs text-slate-500 uppercase font-semibold">Pembangunan & Pemberdayaan</p>
+          <p class="text-2xl font-bold text-slate-800 mt-1">Rp 0</p>
+          <p class="text-xs text-slate-400 mt-1">Fisik, Pelatihan, BLT</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl shadow-sm">
+          <p class="text-xs text-slate-500 uppercase font-semibold">Realisasi Berjalan</p>
+          <p class="text-2xl font-bold text-teal-600 mt-1">0%</p>
+          <p class="text-xs text-slate-400 mt-1">Update Berkala</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Layanan Publik -->
+  <section id="layanan" class="max-w-6xl mx-auto px-4 py-14">
+    <h3 class="text-2xl font-bold text-slate-900 mb-6 border-l-4 border-emerald-700 pl-3">Layanan & Persyaratan Surat</h3>
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-100">
+        <h4 class="font-bold text-emerald-800 mb-2">Surat Keterangan Domisili</h4>
+        <ul class="text-sm text-slate-600 list-disc list-inside space-y-1">
+          <li>Pengantar Ketua RT setempat</li>
+          <li>Fotokopi KTP & Kartu Keluarga</li>
+        </ul>
+      </div>
+      <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-100">
+        <h4 class="font-bold text-emerald-800 mb-2">Surat Keterangan Usaha (SKU)</h4>
+        <ul class="text-sm text-slate-600 list-disc list-inside space-y-1">
+          <li>Pengantar Ketua RT setempat</li>
+          <li>Fotokopi KTP & Kartu Keluarga</li>
+          <li>Foto/keterangan jenis usaha</li>
+        </ul>
+      </div>
+      <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-100">
+        <h4 class="font-bold text-emerald-800 mb-2">Surat Tidak Mampu / Lainnya</h4>
+        <ul class="text-sm text-slate-600 list-disc list-inside space-y-1">
+          <li>Pengantar Ketua RT setempat</li>
+          <li>Fotokopi KTP & Kartu Keluarga</li>
+          <li>Membawa berkas asli saat pengambilan</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak & Pengaduan -->
+  <section id="kontak" class="bg-emerald-900 text-white py-12 px-4">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h3 class="text-2xl font-bold mb-2">Kantor Pemerintah Kampung Mancong</h3>
+        <p class="text-emerald-200 text-sm mb-4">
+          Kecamatan Jempang, Kabupaten Kutai Barat, Kalimantan Timur.<br />
+          Jam Layanan: Senin – Jumat, 08.00 – 15.00 WITA.
+        </p>
+        <p class="text-sm text-emerald-100">
+          Ada pertanyaan atau pengaduan warga? Hubungi admin kantor kampung melalui WhatsApp.
+        </p>
+      </div>
+      <div class="md:text-right">
+        <!-- Ganti 6281234567890 dengan nomor WA admin -->
+        <a href="https://wa.me/6281234567890?text=Halo%20Admin%20Kampung%20Mancong,%20saya%20ingin%20bertanya%20mengenai%20layanan%20kampung." target="_blank" class="inline-block bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-6 py-3 rounded-lg shadow transition">
+          Hubungi via WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-900 text-slate-400 text-xs text-center py-4">
+    &copy; 2026 Pemerintah Kampung Mancong.
+  </footer>
+
+</body>
+</html>
