@@ -77,6 +77,50 @@
     </div>
   </section>
 
+  <!-- Aparat & Profil Pimpinan Kampung -->
+<section id="aparat" class="max-w-6xl mx-auto px-4 py-12 border-t border-slate-200">
+  <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+    <div>
+      <h3 class="text-2xl font-bold text-slate-900 border-l-4 border-emerald-700 pl-3">
+        Profil Kepala Kampung &amp; Aparat
+      </h3>
+      <p class="text-sm text-slate-600 mt-1">
+        Susunan pemerintahan Kampung Mancong (sesuaikan dengan SK &amp; mutasi terbaru).
+      </p>
+    </div>
+    <div class="flex flex-wrap gap-2 text-xs font-semibold" id="filter-aparat">
+      <button type="button" data-role="semua" class="px-3 py-1.5 rounded-lg bg-emerald-700 text-white">Semua</button>
+      <button type="button" data-role="pimpinan" class="px-3 py-1.5 rounded-lg bg-slate-200 text-slate-700 hover:bg-slate-300">Pimpinan</button>
+      <button type="button" data-role="sekretariat" class="px-3 py-1.5 rounded-lg bg-slate-200 text-slate-700 hover:bg-slate-300">Sekretariat</button>
+      <button type="button" data-role="pelaksana" class="px-3 py-1.5 rounded-lg bg-slate-200 text-slate-700 hover:bg-slate-300">Kasi &amp; Kaur</button>
+    </div>
+  </div>
+
+  <!-- Kartu Kepala Kampung (Unggulan) -->
+  <div data-role="pimpinan" class="aparat-card bg-white rounded-xl shadow-sm border border-emerald-200 p-6 mb-6 flex flex-col md:flex-row gap-6 items-center">
+    <img
+      src="./foto/petinggi.jpg"
+      alt="Kepala Kampung Mancong"
+      onerror="this.replaceWith(buatAvatar('PK', 'bg-emerald-800 text-white w-24 h-24 text-2xl'))"
+      class="w-24 h-24 rounded-full object-cover border-2 border-emerald-700 shrink-0"
+    />
+    <div class="text-center md:text-left">
+      <span class="inline-block text-xs font-semibold uppercase tracking-wide bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded-full mb-1">
+        Kepala Kampung / Petinggi
+      </span>
+      <h4 class="text-xl font-bold text-slate-900">[Nama Kepala Kampung]</h4>
+      <p class="text-sm text-slate-500 mb-2">Periode Jabatan: [Tahun Mulai – Tahun Selesai] &bull; No. SK: [Nomor SK]</p>
+      <p class="text-sm text-slate-600">
+        Memimpin penyelenggaraan pemerintahan, pembangunan, pembinaan kemasyarakatan, dan pemberdayaan masyarakat Kampung Mancong.
+      </p>
+    </div>
+  </div>
+
+  <!-- Grid Perangkat Kampung -->
+  <div id="grid-perangkat" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+</section>
+
+
   <!-- Transparansi APB Kampung -->
   <section id="transparansi" class="bg-slate-100 py-14 px-4">
     <div class="max-w-6xl mx-auto">
