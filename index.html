@@ -387,7 +387,27 @@
     return card;
   }
 
-  function renderPerangkat(filterRole = 'semua') {
+  function sembunyikanSemuaAparat() {
+    const gridPerangkat = document.getElementById('grid-perangkat');
+    const gridBpk = document.getElementById('grid-bpk');
+    const blokBpk = document.getElementById('blok-bpk');
+
+    if (gridPerangkat) {
+      gridPerangkat.innerHTML = '';
+      gridPerangkat.classList.add('hidden');
+    }
+    if (gridBpk) {
+      gridBpk.innerHTML = '';
+    }
+    if (blokBpk) {
+      blokBpk.classList.add('hidden');
+    }
+    document.querySelectorAll('#aparat [data-role="pimpinan"].aparat-card').forEach(el => {
+      el.classList.add('hidden');
+    });
+  }
+
+  function renderPerangkat(filterRole) {
     const gridPerangkat = document.getElementById('grid-perangkat');
     const gridBpk = document.getElementById('grid-bpk');
     const blokBpk = document.getElementById('blok-bpk');
@@ -419,9 +439,23 @@
     });
   }
 
+  let roleAktif = null;
+
   document.querySelectorAll('#filter-aparat button').forEach(btn => {
     btn.addEventListener('click', () => {
       const role = btn.dataset.role;
+
+      // Klik tombol yang sama lagi untuk menutup kembali daftarnya
+      if (roleAktif === role) {
+        roleAktif = null;
+        document.querySelectorAll('#filter-aparat button').forEach(b => {
+          b.className = 'px-3 py-1.5 rounded-lg bg-slate-200 text-slate-700 hover:bg-slate-300';
+        });
+        sembunyikanSemuaAparat();
+        return;
+      }
+
+      roleAktif = role;
       document.querySelectorAll('#filter-aparat button').forEach(b => {
         const aktif = b === btn;
         b.className = aktif
@@ -432,7 +466,8 @@
     });
   });
 
-  renderPerangkat('semua');
+  // Kondisi awal: tersembunyi sampai tombol filter diklik
+  sembunyikanSemuaAparat();
 </script>
   
 </body>
